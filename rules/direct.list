@@ -1,11 +1,11 @@
 # NAME: Direct
 # AUTHOR: lucian1037
 # DOMAIN-KEYWORD: 0
-# DOMAIN-SUFFIX: 28
+# DOMAIN-SUFFIX: 30
 # IP-CIDR: 7
 # IP-CIDR6: 2
 # USER-AGENT: 0
-# TOTAL: 37
+# TOTAL: 39
 DOMAIN-SUFFIX,zlattice.top
 DOMAIN-SUFFIX,ps.air-outer.com
 DOMAIN-SUFFIX,a-ocnfniawgw.cn-shanghai.fcapp.run
@@ -34,6 +34,8 @@ DOMAIN-SUFFIX,sub.omniai.cc
 DOMAIN-SUFFIX,ai.chatflowsai.com
 DOMAIN-SUFFIX,apikey.casa
 DOMAIN-SUFFIX,anytoken.us.ci
+DOMAIN-SUFFIX,api.duduplus.cv
+DOMAIN-SUFFIX,xingchiapi.com
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
 IP-CIDR,192.168.0.0/16,no-resolve
