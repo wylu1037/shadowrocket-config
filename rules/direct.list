@@ -35,7 +35,7 @@ DOMAIN-SUFFIX,ai.chatflowsai.com
 DOMAIN-SUFFIX,apikey.casa
 DOMAIN-SUFFIX,anytoken.us.ci
 DOMAIN-SUFFIX,api.duduplus.cv
-# DOMAIN-SUFFIX,xingchiapi.com
+DOMAIN-SUFFIX,xingchiapi.com
 DOMAIN-SUFFIX,fast1.fly
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,172.16.0.0/12,no-resolve
